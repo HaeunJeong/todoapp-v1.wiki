@@ -1,7 +1,8 @@
 ## Architecture
 - Spring Boot
 - JPA
-- 
+- Gradle
+- AWS Aurora
 
 ***
 
