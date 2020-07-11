@@ -1,3 +1,10 @@
+## Architecture
+- Spring Boot
+- JPA
+- 
+
+***
+
 ## 고민
 ### 1. TODO list -> DB에 저장하는 방식
 사용자의 행위를 DB에 저장하는 방식을 아래와 같이 생각해볼 수 있었다.
